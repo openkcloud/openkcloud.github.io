@@ -78,6 +78,28 @@
       </p>
 
       <div class="latest-posts-grid">
+        <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-KACI-AI-Cloud-SC-11th');return false;">
+          <div class="latest-post-img">
+            <img src="images/20261124_AI Cloud SC_1.jpg" alt="KACI_AI-Cloud_SC">
+          </div>
+          <div class="latest-post-content">
+            <span class="latest-post-type conference">CONFERENCE</span>
+            <div class="latest-post-title">KACI AI-Cloud 분과위원회에서 과제를 소개했습니다.</div>
+            <div class="latest-post-date">2026.11.30</div>
+          </div>
+        </a>
+
+        <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-openKcloud-DevDay-2026-pt');return false;">
+          <div class="latest-post-img">
+            <img src="images/20261110_devday thumb.png" alt="openKcloud DevDay 2026 발표자료 및 영상 공개">
+          </div>
+          <div class="latest-post-content">
+            <span class="latest-post-type conference">CONFERENCE</span>
+            <div class="latest-post-title">openKcloud DevDay 2026 발표자료 및 영상 공개</div>
+            <div class="latest-post-date">2026.11.30</div>
+          </div>          
+        </a>
+
         <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-v020');return false;">
           <div class="latest-post-img">
             <img src="images/openkcloud_v0.2.0.png" alt="openkcloud_v0.2.0">
@@ -89,36 +111,14 @@
           </div>
         </a>
 
-        <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-openKcloud-DevDay-2026-before');return false;">
+        <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-k-cloud-tech-day-2026');return false;">
           <div class="latest-post-img">
-            <img src="images/devday2026_recru.png" alt="openKcloud DevDay 2026 개최 안내">
+            <img src="images/20261027-k-cloud tech day_thumb.png" alt="2026 k-cloud tech day">
           </div>
           <div class="latest-post-content">
-            <span class="latest-post-type conference">CONFERENCE</span>
-            <div class="latest-post-title">openKcloud 3rd 컨퍼런스 - openKcloud DevDay 2026<br>개최</div>
-            <div class="latest-post-date">2026.11.02</div>
-          </div>          
-        </a>
-
-        <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-k-cloud-workshop-2026');return false;">
-          <div class="latest-post-img">
-            <img src="images/k-cloud_workshop_2026.jpg" alt="클라우드 분과 유관과제 워크샵 개최">
-          </div>
-          <div class="latest-post-content">
-            <span class="latest-post-type blog">Workshop</span>
-            <div class="latest-post-title">K-클라우드 기술개발 사업 “클라우드 분과” 유관과제와 워크샵을 진행했습니다.</div>
-           <div class="latest-post-date">2026.07.22</div>
-          </div>
-        </a>
-
-        <a href="#" class="latest-post-card" onclick="showPage('news');openNewsDrawer('news-PoC-Service-2026');return false;">
-          <div class="latest-post-img">
-            <img src="images/poc_system.png" alt="openKcloud 1st PoC Service">
-          </div>
-          <div class="latest-post-content">
-            <span class="latest-post-type conference">PoC-SERVICE</span> 
-            <div class="latest-post-title">openKcloud 플랫폼 기능 통합 및 상호 운영 지원을 위한 openKcloud 1차 시범서비스를 오픈합니다. </div>
-            <div class="latest-post-date">2026.07.09</div>
+            <span class="latest-post-type conference">CONFERENCE</span> 
+            <div class="latest-post-title">K-클라우드 Tech Day 2026에 참석했습니다.</div>
+            <div class="latest-post-date">2026.11.04</div>
           </div>
         </a>
 
@@ -1718,13 +1718,85 @@
 
     <!-- Filter tabs -->
     <div class="news-filter-bar">
-      <button class="news-filter-btn active" onclick="filterNews(this,'all')">전체 <span class="news-count-badge">13</span></button>
+      <button class="news-filter-btn active" onclick="filterNews(this,'all')">전체 <span class="news-count-badge">17</span></button>
       <button class="news-filter-btn" onclick="filterNews(this,'release')">🚀 릴리스 <span class="news-count-badge">3</span></button>
-      <button class="news-filter-btn" onclick="filterNews(this,'blog')">📑 공지 &amp;💻 블로그 <span class="news-count-badge">8</span></button>
+      <button class="news-filter-btn" onclick="filterNews(this,'blog')">📑 공지 &amp;💻 블로그 <span class="news-count-badge">11</span></button>
       <button class="news-filter-btn" onclick="filterNews(this,'roadmap')">🧭 로드맵 <span class="news-count-badge">1</span></button>
       <button class="news-filter-btn" onclick="filterNews(this,'media')">📰 미디어 <span class="news-count-badge">2</span></button>
     </div>
     <div class="news-grid" id="news-grid">
+      <!-- BLOG 11 -->
+      <div class="news-card reveal" data-cat="blog" onclick="openNewsDrawer('news-KACI-AI-Cloud-SC-11th')">
+        <div class="news-card-img">
+          <img src="images/20261124_AI Cloud SC_1.jpg" alt="KACI AI-Cloud 11th SC" class="news-card-thumb">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="news-date">2026.11.30</span>
+            <span class="news-tag-pill tag-blog">공지</span>
+          </div>
+          <div class="news-card-title">KACI의 제11차 AI-Cloud 분과위원회에서 openKcloud 프로젝트 소개</div>
+          <p class="news-card-excerpt">AI-Cloud 분과위원사 대상 openKcloud 프로젝트 및 과제 소개</p>
+          <div class="news-card-footer">
+            <span class="news-read-more">상세 보기</span>
+            <span class="news-source-badge">컨퍼런스</span>
+          </div>
+        </div>
+      </div>
+      <!-- BLOG 10 -->
+      <div class="news-card reveal" data-cat="blog" onclick="openNewsDrawer('news-openKcloud-DevDay-2026-pt')">
+        <div class="news-card-img">
+          <img src="images/20261110_devday thumb.png" alt="openKcloud DevDay 2026 PT and video" class="news-card-thumb">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="news-date">2026.11.30</span>
+            <span class="news-tag-pill tag-blog">공지</span>
+          </div>
+          <div class="news-card-title">openKcloud DevDay 2026 발표자료 및 영상 공개</div>
+          <p class="news-card-excerpt">2026년 11월 10일 ST Center에서 개최한 openKcloud 커뮤니티 제3차 컨퍼런스 결과물을 공유합니다.</p>
+          <div class="news-card-footer">
+            <span class="news-read-more">상세 보기</span>
+            <span class="news-source-badge">컨퍼런스</span>
+          </div>
+        </div>
+      </div>
+      <!-- RELEASE 3 -->
+      <div class="news-card reveal" data-cat="release" onclick="openNewsDrawer('news-v020')">
+        <div class="news-card-img">
+           <img src="images/openkcloud_v0.2.0.png" alt="openKcloud_v0.2.0" class="news-card-thumb">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="news-date">2026.11.27</span>
+            <span class="news-tag-pill tag-release">RELEASE</span>
+          </div>
+          <div class="news-card-title">openKcloud v0.2.0 공식 릴리스</div>
+          <p class="news-card-excerpt">openKcloud v0.2.0은 지원 가속기 5종 확대, 장치 분할·공유 및 DRA 할당, OpenStack 대시보드·Magnum 배포 구성 요소, 모니터링 API v2, 통합 관리 포털을 새로 제공하는 2차년도 통합 릴리스</p>
+          <div class="news-card-footer">
+            <span class="news-read-more">상세 보기</span>
+            <span class="news-source-badge">v0.2.0</span>
+          </div>
+        </div>
+      </div>
+      <!-- BLOG 9 -->
+      <div class="news-card reveal" data-cat="blog" onclick="openNewsDrawer('news-k-cloud-tech-day-2026')">
+        <div class="news-card-img">
+          <img src="images/20261027-k-cloud tech day_thumb.png" alt="k-cloud tech day 2026" class="news-card-thumb">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="news-date">2026.11.04</span>
+            <span class="news-tag-pill tag-blog">공지</span>
+          </div>
+          <div class="news-card-title">K-클라우드 Tech Day 2026 참석</div>
+          <p class="news-card-excerpt">2026. 10. 27. 서울 AI허브엣 국산 AI반도체 기반 데이터센터 구축을 위한 기술개발 현황 공유 행사</p>
+          <div class="news-card-footer">
+            <span class="news-read-more">상세 보기</span>
+            <span class="news-source-badge">컨퍼런스</span>
+          </div>
+        </div>
+      </div>
       <!-- BLOG 8 -->
       <div class="news-card reveal" data-cat="blog" onclick="openNewsDrawer('news-openKcloud-DevDay-2026-before')">
         <div class="news-card-img">
@@ -1776,24 +1848,6 @@
           <div class="news-card-footer">
             <span class="news-read-more">상세 보기</span>
             <span class="news-source-badge">시범서비스</span>
-          </div>
-        </div>
-      </div>
-      <!-- RELEASE 3 -->
-      <div class="news-card reveal" data-cat="release" onclick="openNewsDrawer('news-v020')">
-        <div class="news-card-img">
-           <img src="images/openkcloud_v0.2.0.png" alt="openKcloud_v0.2.0" class="news-card-thumb">
-        </div>
-        <div class="news-card-body">
-          <div class="news-meta">
-            <span class="news-date">2026.11.27</span>
-            <span class="news-tag-pill tag-release">RELEASE</span>
-          </div>
-          <div class="news-card-title">openKcloud v0.2.0 공식 릴리스</div>
-          <p class="news-card-excerpt">openKcloud v0.2.0은 지원 가속기 5종 확대, 장치 분할·공유 및 DRA 할당, OpenStack 대시보드·Magnum 배포 구성 요소, 모니터링 API v2, 통합 관리 포털을 새로 제공하는 2차년도 통합 릴리스</p>
-          <div class="news-card-footer">
-            <span class="news-read-more">상세 보기</span>
-            <span class="news-source-badge">v0.2.0</span>
           </div>
         </div>
       </div>
@@ -2214,8 +2268,47 @@
         <span style="border-left:1px solid var(--border);padding-left:12px;">그 외 — 게시자 닉네임 첫 글자</span>
       </div>
       <div class="forum-threads">
+        <div class="forum-thread pinned" data-cat="announce" onclick="openThreadDetail(14)">
+          <div class="thread-avatar avatar-blue">K</div>
+          <div class="thread-body">
+            <div class="thread-title-row">
+              <span class="thread-pin">📌</span>
+              <span class="thread-title">📢 KACI 제11차 AI-Cloud 분과위원회에서 openKcloud 프로젝트 소개</span>
+              <span class="thread-badge badge-announce">ANNOUNCE</span>
+            </div>
+            <div class="thread-meta">
+              <span>openKcloud 커뮤니티</span>
+              <span>·</span>
+              <span>AI-Cloud 분과위원사 대상 openKcloud 프로젝트 및 과제 소개</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span class="thread-stat-num">💬 0</span>
+            <span class="thread-time">2026-11-30</span>
+          </div>
+        </div>
 
-        <div class="forum-thread pinned" data-cat="announce" onclick="openThreadDetail(11)">
+        <div class="forum-thread pinned" data-cat="announce" onclick="openThreadDetail(13)">
+          <div class="thread-avatar avatar-green">K</div>
+          <div class="thread-body">
+            <div class="thread-title-row">
+              <span class="thread-pin">📌</span>
+              <span class="thread-title">📢 openKcloud DevDay 2026 발표자료 및 영상 공개</span>
+              <span class="thread-badge badge-announce">ANNOUNCE</span>
+            </div>
+            <div class="thread-meta">
+              <span>openKcloud 커뮤니티</span>
+              <span>·</span>
+              <span>2차년도 AI 반도체 클라우드 플랫폼 아키텍처 및 주요 기술 공유</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span class="thread-stat-num">💬 0</span>
+            <span class="thread-time">2026-11-30</span>
+          </div>
+        </div>
+
+        <div class="forum-thread pinned" data-cat="announce" onclick="openThreadDetail(12)">
           <div class="thread-avatar avatar-teal">K</div>
           <div class="thread-body">
             <div class="thread-title-row">
@@ -2235,6 +2328,26 @@
           </div>
         </div>
 
+        <div class="forum-thread pinned" data-cat="announce" onclick="openThreadDetail(11)">
+          <div class="thread-avatar avatar-blue">K</div>
+          <div class="thread-body">
+            <div class="thread-title-row">
+              <span class="thread-pin">📌</span>
+              <span class="thread-title">📢 K-클라우드 Tech Day 2026 참석</span>
+              <span class="thread-badge badge-announce">ANNOUNCE</span>
+            </div>
+            <div class="thread-meta">
+              <span>openKcloud 커뮤니티</span>
+              <span>·</span>
+              <span>국산 AI반도체 기반 데이터센터 구축을 위한 기술개발 현황 공유 행사</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span class="thread-stat-num">💬 0</span>
+            <span class="thread-time">2026-11-04</span>
+          </div>
+        </div>
+        
         <div class="forum-thread pinned" data-cat="announce" onclick="openThreadDetail(10)">
           <div class="thread-avatar avatar-blue">K</div>
           <div class="thread-body">
